@@ -103,4 +103,4 @@ Open an [issue](https://github.com/BIkodo/bikodo-status/issues). Report security
 
 ## Licence
 
-[MIT](LICENSE). Made by [BIKODO](https://bikodo.dev), a marketplace and community for ready-to-use code.
+[MIT](LICENSE). Author: Adminius, [BIKODO](https://bikodo.dev), a marketplace and community for ready-to-use code.
